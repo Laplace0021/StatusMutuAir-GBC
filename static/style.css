@@ -1,0 +1,121 @@
+/* =========================================
+   RESET DASAR & TYPOGRAPHY
+   ========================================= */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #e3f2fd; /* Biru air yang sangat lembut */
+    color: #333;
+    line-height: 1.6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* =========================================
+   CONTAINER (KOTAK UTAMA)
+   ========================================= */
+.container {
+    background-color: #ffffff;
+    width: 100%;
+    max-width: 500px;
+    padding: 35px 30px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08); /* Efek melayang */
+}
+
+h2 {
+    text-align: center;
+    color: #0d47a1; /* Biru dongker untuk judul */
+    margin-bottom: 25px;
+    font-size: 22px;
+    border-bottom: 2px solid #bbdefb;
+    padding-bottom: 15px;
+}
+
+/* =========================================
+   FORM ELEMENTS (INPUT & LABEL)
+   ========================================= */
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    font-weight: 600;
+    font-size: 14px;
+    margin-bottom: 6px;
+    color: #555;
+}
+
+input[type="number"] {
+    padding: 12px 15px;
+    margin-bottom: 18px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+    background-color: #f9fbfd;
+    transition: all 0.3s ease;
+}
+
+/* Efek saat kotak input diklik (fokus) */
+input[type="number"]:focus {
+    outline: none;
+    border-color: #2196f3;
+    box-shadow: 0 0 0 3px rgba(33, 150, 243, 0.2);
+    background-color: #ffffff;
+}
+
+/* =========================================
+   TOMBOL PREDIKSI
+   ========================================= */
+input[type="submit"] {
+    margin-top: 10px;
+    padding: 14px;
+    background-color: #1976d2; /* Biru laut tegas */
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.1s ease;
+}
+
+/* Efek saat kursor berada di atas tombol */
+input[type="submit"]:hover {
+    background-color: #1565c0;
+}
+
+/* Efek saat tombol ditekan */
+input[type="submit"]:active {
+    transform: scale(0.98);
+}
+
+/* =========================================
+   TAMPILAN HASIL PREDIKSI
+   ========================================= */
+.result {
+    margin-top: 25px;
+    padding: 15px;
+    text-align: center;
+    background-color: #e8f5e9; /* Hijau pucat sebagai default aman */
+    color: #1b5e20;
+    border-radius: 6px;
+    border-left: 5px solid #4caf50;
+    font-size: 16px;
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+/* Animasi sederhana agar teks hasil muncul perlahan */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}

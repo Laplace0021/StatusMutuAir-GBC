@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Sistem Prediksi Mutu Air</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+<body>
+    <div class="container">
+        <h2>Sistem Deteksi Polusi Air (SDG 6.3)</h2>
+        <form action="/result" method="POST">
+            
+            <label for="Temperatur ">Temperatur Air (°C)</label>
+            <input type="number" id="Temperatur " name="Temperatur " step="any" required placeholder="Contoh: 28.5">
+
+            <label for="TDS">Total Dissolved Solids / TDS (mg/L)</label>
+            <input type="number" id="TDS" name="TDS" step="any" required placeholder="Contoh: 300">
+
+            <label for="TSS">Total Suspended Solids / TSS (mg/L)</label>
+            <input type="number" id="TSS" name="TSS" step="any" required placeholder="Contoh: 45">
+
+            <label for="pH">Tingkat Keasaman (pH)</label>
+            <input type="number" id="pH" name="pH" step="any" min="0" max="14" required placeholder="Contoh: 7.1">
+
+            <label for="BOD">Biochemical Oxygen Demand / BOD (mg/L)</label>
+            <input type="number" id="BOD" name="BOD" step="any" required placeholder="Contoh: 12">
+
+            <label for="COD">Chemical Oxygen Demand / COD (mg/L)</label>
+            <input type="number" id="COD" name="COD" step="any" required placeholder="Contoh: 30">
+
+            <label for="DO">Dissolved Oxygen / DO (mg/L)</label>
+            <input type="number" id="DO" name="DO" step="any" required placeholder="Contoh: 4.5">
+
+            <label for="CurahHujan">Curah Hujan (mm)</label>
+            <input type="number" id="CurahHujan" name="CurahHujan" step="any" required placeholder="Contoh: 10">
+
+            <input type="submit" value="Analisis Mutu Air">
+        </form>
+
+        {% if prediction_text %}
+            <h3 class="result">{{ prediction_text }}</h3>
+        {% endif %}
+    </div>
+</body>
+</html>
